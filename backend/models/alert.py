@@ -23,4 +23,3 @@ class AlertStats(BaseModel):
     alert_type: str
     severity:   str
     count:      int
-#this is a change in this code
